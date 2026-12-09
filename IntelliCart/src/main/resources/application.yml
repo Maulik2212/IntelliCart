@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: IntelliCart
+  profiles:
+    active: dev
+server:
+  port: 8080
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,env
+  endpoint:
+    health:
+      show-details: always
+info:
+  app:
+    name: IntelliCart
+    description: Intelligent E-Commerce Platform - CSF401 Project 6
+    student: Maulik Gadwal
